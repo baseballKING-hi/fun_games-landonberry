@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b10" />
+    <title>Playbox — Games, Music & Video</title>
+    <meta
+      name="description"
+      content="Discover games, Apple Music playlists, and YouTube videos in one place."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Playbox home">
+        <span class="brand-mark">P</span>
+        <span>PLAYBOX</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-link active" data-section="games">Games</button>
+        <button class="nav-link" data-section="music">Music</button>
+        <button class="nav-link" data-section="video">Video</button>
+      </nav>
+      <div class="profile" aria-label="Profile">LB</div>
+    </header>
+
+    <main>
+      <section id="games" class="page-section active" aria-labelledby="games-title">
+        <div class="hero">
+          <div>
+            <p class="eyebrow">THE ULTIMATE GAME HUB</p>
+            <h1 id="games-title">Find your next<br /><span>obsession.</span></h1>
+          </div>
+          <div class="hero-count">
+            <strong id="game-count">501</strong>
+            <span>games to explore</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="game-search" type="search" placeholder="Search games" autocomplete="off" />
+          </label>
+          <div id="category-filters" class="filters" aria-label="Game categories"></div>
+        </div>
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">DISCOVER</p>
+            <h2 id="catalog-title">Featured games</h2>
+          </div>
+          <button id="shuffle-games" class="ghost-button" type="button">Shuffle</button>
+        </div>
+        <div id="game-grid" class="game-grid" aria-live="polite"></div>
+        <button id="load-more" class="load-more" type="button">Load more games</button>
+      </section>
+
+      <section id="music" class="page-section" aria-labelledby="music-title">
+        <div class="media-heading">
+          <p class="eyebrow">APPLE MUSIC</p>
+          <h1 id="music-title">Listen to the <span>moment.</span></h1>
+        </div>
+        <div class="music-layout">
+          <article class="music-card featured-music">
+            <div class="music-art art-red"><span>TOP HITS</span></div>
+            <div>
+              <p class="eyebrow">PLAYLIST</p>
+              <h2>Today's Top Hits</h2>
+              <p>The biggest songs, right now.</p>
+              <a
+                class="primary-button"
+                href="https://music.apple.com/us/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in Apple Music</a>
+            </div>
+          </article>
+          <div class="playlist-grid">
+            <a class="playlist-card" href="https://music.apple.com/us/genre/gaming/34" target="_blank" rel="noopener noreferrer">
+              <div class="playlist-art art-purple">GAMING</div>
+              <span>Gaming</span>
+            </a>
+            <a class="playlist-card" href="https://music.apple.com/us/genre/dance/17" target="_blank" rel="noopener noreferrer">
+              <div class="playlist-art art-blue">ENERGY</div>
+              <span>Dance</span>
+            </a>
+            <a class="playlist-card" href="https://music.apple.com/us/genre/hip-hop-rap/18" target="_blank" rel="noopener noreferrer">
+              <div class="playlist-art art-orange">BASS</div>
+              <span>Hip-Hop/Rap</span>
+            </a>
+            <a class="playlist-card" href="https://music.apple.com/us/genre/electronic/7" target="_blank" rel="noopener noreferrer">
+              <div class="playlist-art art-green">BEATS</div>
+              <span>Electronic</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="page-section" aria-labelledby="video-title">
+        <div class="media-heading">
+          <p class="eyebrow">YOUTUBE</p>
+          <h1 id="video-title">Watch & <span>explore.</span></h1>
+        </div>
+        <div class="video-grid">
+          <article class="video-card">
+            <iframe
+              src="https://www.youtube.com/embed/0e3GPea1Tyg"
+              title="YouTube gaming video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+            <h2>Gaming on YouTube</h2>
+            <p>Streams, highlights, and walkthroughs</p>
+          </article>
+          <article class="video-card">
+            <iframe
+              src="https://www.youtube.com/embed/videoseries?list=PLHs1YH1-hOiylKq4Mr3yA2nBE8G6I7iDn"
+              title="YouTube music video playlist"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+            <h2>Music videos</h2>
+            <p>Watch the latest visual experiences</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
